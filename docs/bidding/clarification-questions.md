@@ -26,6 +26,8 @@ Before the deadline for questions. It is often much earlier than the deadline fo
 
 In the EU, additional information that was requested in good time must reach all bidders at least six days before the deadline for bids, or four days in accelerated procedures ([Directive 2014/24/EU](https://eur-lex.europa.eu/eli/dir/2014/24/oj), Article 53(2)). If it comes later, the buyer must extend the deadline (Article 47(3)).
 
+The earlier you find a tender, the more time you have for questions. A [filter in Tender Navigator](../filters/how-filters-work.md) checks for new tenders every day, so this does not depend on when somebody last looked at the portal.
+
 ## Who sees the answer?
 
 As a rule, all bidders. In the EU, the information goes to all tenderers taking part (Article 53(2)). In US federal sealed bidding, information that bidders need is given to all of them as an amendment ([FAR 52.214-6](https://www.acquisition.gov/far/52.214-6)). Read the answers to other bidders' questions too. They can change what you have to offer.

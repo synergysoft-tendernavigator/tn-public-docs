@@ -39,6 +39,7 @@ A detailed specification is not unlawful in itself.
 2. **Look for earlier notices** of the same buyer, such as a prior information notice or a market consultation.
 3. **Compare the cost of the bid with a realistic chance.** If only one supplier can meet the specification, do not bid unless you have another good reason.
 4. **Get legal advice early** if you want to act against a requirement. The time limits can start before the bids are submitted. See [Feedback, standstill and challenges](feedback-standstill-and-challenges.md).
+5. **Keep alternatives in view.** It is easier to drop a doubtful tender when others are waiting. A [filter](../filters/create-a-filter.md) looks for new ones in your field every day.
 
 ## Is it pointless to bid against the current supplier?
 

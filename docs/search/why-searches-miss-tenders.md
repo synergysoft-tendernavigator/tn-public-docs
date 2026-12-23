@@ -20,7 +20,7 @@ A search finds what the notice says, not what the contract is about. Buyers desc
 ## Find the gap with a tender you know
 
 1. Take a tender you know and wanted to find. Open the original and check that it is still open.
-2. Search in **Tender search** for a rare word from its title, with nothing else filled in.
+2. Search for a rare word from its title, with nothing else filled in. The [public search](https://tendernavigator.com/search) is enough for this test.
 3. If it appears, open it and note the words, the buyer country and the codes. Compare them with your own search. The difference is the reason.
 4. If it does not appear, try the title in the original language, or two or three distinctive words from it.
 5. Still nothing? The notice may not be in the database, or not yet. See [Tender sources and coverage](../sources/tender-sources-and-coverage.md) and tell [support](https://tendernavigator.com/support) the portal and the notice number.

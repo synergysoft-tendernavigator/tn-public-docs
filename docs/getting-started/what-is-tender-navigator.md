@@ -22,6 +22,17 @@ A **filter** is stored on your account and asks the same question every day. For
 
 Read more in [How filters work](../filters/how-filters-work.md).
 
+## Is it right for my company?
+
+| Worth trying if you | Less useful if you |
+| --- | --- |
+| Look for contracts in several countries or on several portals | Bid only on one portal that already sends you suitable alerts |
+| Have nobody who can check portals every day | Need a tool that prepares and submits the bid |
+| Spend too much time on notices that do not fit | Sell only to private companies |
+| Want to see in writing why a tender was chosen | Need several users in one shared workspace |
+
+The search costs nothing and needs no account, so you can [test it with your own words](https://tendernavigator.com/search) before you decide.
+
 ## What does Tender Navigator not do?
 
 - It does not submit bids or applications. You bid on the buyer's portal.

@@ -51,6 +51,7 @@ So that nobody can react to another offer and the buyer cannot favour anyone. In
 
 - In [My Lists](../results/lists-and-stages.md), set the stage to **Won** or **Lost**.
 - Write the reasons in your own records, sorted by criterion.
+- Be early next time. When the contract ends, the work may be advertised again. A [filter](../filters/create-a-filter.md) with the right keywords and codes can show you the new notice.
 - If the same reason appears several times, change your selection. For example, add to the [evaluation brief](../evaluation/write-an-evaluation-brief.md): "Mark as Unmatched if price is the only award criterion."
 
 ---

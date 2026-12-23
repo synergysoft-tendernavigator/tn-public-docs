@@ -12,7 +12,7 @@ This list explains words you meet in notices and tender documents, in the order 
 | Incumbent | The supplier that holds the current contract |
 | Tender | In Tender Navigator, the opportunity itself. In legal texts, often the offer of the supplier |
 | Bid, tender, proposal | The supplier's offer. The word depends on country and procedure |
-| Notice | The public announcement of a procurement |
+| Notice | The public announcement of a procurement. [Search current notices](https://tendernavigator.com/search), no account needed |
 | Tender documents, procurement documents | Everything that describes the contract and the procedure: notice, specification, instructions, award criteria, draft contract, answers and changes |
 | Invitation to tender (ITT), request for proposal (RFP) | The invitation to submit an offer, with the documents |
 | Request for quotation (RFQ) | Asks mainly for a price for a clearly defined need |

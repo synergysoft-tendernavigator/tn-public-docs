@@ -33,7 +33,7 @@ The team tests each change in **Tender search**, which uses no evaluations:
 | Remove 48000000 as well, because the company does not resell software packages | 363 |
 | Replace the three general keywords with `Softwareentwicklung`, `Softwarepflege`, `Webanwendung`, `Webanwendungen` and `Weiterentwicklung` | 88 |
 
-**What this shows:** removing the codes helped, but the general keywords were the main cause. Any one keyword is enough, and `IT` and `Software` appear in all kinds of notices.
+**What this shows:** removing the codes helped, but the general keywords were the main cause. Any one keyword is enough, and `IT` and `Software` appear in all kinds of notices. The precise search also saves evaluations: 88 open tenders fit into one month of the free [Basic plan](../plans-and-billing/plans-and-limits.md), 527 do not.
 
 The team then opens the filter, presses **Edit** in **What & where** and in **Codes**, enters the new conditions and saves.
 

@@ -2,7 +2,7 @@
 
 Tender Navigator helps suppliers find public tenders without visiting every procurement portal. It is made for small companies, tender specialists and sales teams, and searches notices from more than 200 sources in one place. Save a search as a filter, describe what your company can deliver, and new tenders are evaluated against that description every day, each with a written reasoning.
 
-**[Official website](https://tendernavigator.com/)** | **[Get your first evaluated tender](docs/getting-started/quick-start.md)** | **[All guides](docs/README.md)**
+**[Search tenders without an account](https://tendernavigator.com/search)** | **[Start free](https://tendernavigator.com/signup)** | **[Official website](https://tendernavigator.com/)** | **[Get your first evaluated tender](docs/getting-started/quick-start.md)** | **[All guides](docs/README.md)**
 
 ## What do you want to do?
 
@@ -31,6 +31,17 @@ A fictional company in Birmingham maintains public buildings and has never used 
 4. **Decision.** Somebody opens the original notice, checks the deadline and the mandatory requirements, and takes only suitable tenders to the team.
 
 [See every step with the settings to copy](docs/examples/uk-building-maintenance.md). Two more examples show what to do about [too many hardware tenders for an IT service company](docs/examples/it-services-german-speaking-countries.md) and about [equipment tenders without a published value](docs/examples/equipment-tenders-without-a-value.md).
+
+## What changes compared with searching by hand?
+
+| Work | By hand | With Tender Navigator |
+| --- | --- | --- |
+| Look for tenders | Open every portal separately | One search across more than 200 sources |
+| Catch new ones | Repeat the search yourself | An active filter checks every day |
+| Sort out what does not fit | Read every notice | Each new tender your filter finds gets a verdict with a written reasoning |
+| Inform colleagues | Copy details into an email | Send a link or an exported list |
+
+On 23 December 2026 the database held about 181,000 open tenders from 155 countries. [See the current figures](https://tendernavigator.com/market-insights) or read [whether Tender Navigator is right for your company](docs/getting-started/what-is-tender-navigator.md#is-it-right-for-my-company).
 
 ## What should I know before I start?
 

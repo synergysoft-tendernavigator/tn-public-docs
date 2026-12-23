@@ -14,7 +14,7 @@ Use the system your buyers use. If you sell in several regions, add codes from m
 
 ## Find a code by name
 
-1. Click **CPV**, **NAICS** or **UNSPSC**.
+1. Open the [public search](https://tendernavigator.com/search), which needs no account, or **Tender search** in the dashboard. Click **CPV**, **NAICS** or **UNSPSC**.
 2. Type a word such as `maintenance`, or several words. Every word must appear in the name of the code. The names are in English.
 3. Read the whole name, not just the first words.
 4. Click the entry you want. It appears as a chip in the field. Repeat for more codes.

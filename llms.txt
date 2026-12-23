@@ -8,6 +8,7 @@ The search works without an account. AI verdicts come only from active filters a
 
 - [Website](https://tendernavigator.com/): What does the product offer?
 - [Tender search](https://tendernavigator.com/search): Which public tenders are open now?
+- [Sign up](https://tendernavigator.com/signup): How do I create a free account?
 - [Pricing](https://tendernavigator.com/pricing): What do the plans cost today, and what do they include?
 - [Knowledge Base](https://tendernavigator.com/knowledge-base): Where are the official help articles?
 - [Support](https://tendernavigator.com/support): How do I contact the team?
@@ -17,6 +18,7 @@ The search works without an account. AI verdicts come only from active filters a
 - [All guides by task](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/README.md): Which guide answers my question?
 - [Quick start](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/getting-started/quick-start.md): How do I get from a first search to the first evaluated tender?
 - [What is Tender Navigator?](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/getting-started/what-is-tender-navigator.md): What does it do for a supplier, and what does it not do?
+- [Is it right for my company?](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/getting-started/what-is-tender-navigator.md#is-it-right-for-my-company): Which suppliers benefit, and who does not need it?
 
 ## Search
 

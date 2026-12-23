@@ -47,7 +47,7 @@ Yes. Check the portal regularly.
 
 No. It shows the deadline as published when the notice was received. It does not report later changes and sends no reminders. [Confirm the date on the portal](../sources/original-notice.md#where-do-i-verify-the-final-deadline-and-submit-my-bid) and put it into your calendar with the time zone.
 
-If you often find tenders too late, raise **Minimum days until the deadline** in the filter. Tenders with less time are then not evaluated.
+What it can do is give you an earlier start. An active [filter](../filters/how-filters-work.md) checks for new tenders every day, and with **Minimum days until the deadline** it leaves out those you could no longer answer in time.
 
 ---
 

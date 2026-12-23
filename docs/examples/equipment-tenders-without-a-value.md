@@ -72,6 +72,8 @@ Everyone with the link can see the verdict and the reasoning without an account.
 
 For the external partner, the company sends the address of the original notice instead.
 
+**The result:** one changed setting brings back all 14 tenders. The team has checked one of them in the original and shared it with a colleague through one link.
+
 ## Which mistakes are likely here?
 
 | Mistake | What happens | Correction |

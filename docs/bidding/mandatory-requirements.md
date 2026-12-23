@@ -53,7 +53,7 @@ In the EU, not always. The buyer must accept the European Single Procurement Doc
 
 ## What can Tender Navigator check for me?
 
-You can write your fixed limits into the evaluation brief, for example "Mark as Unmatched if the notice requires a security clearance that we do not hold." The AI then applies the rule to the text of the notice.
+It can save you from reading notices that fail on a limit you already know. Write your fixed limits once into the [evaluation brief](../evaluation/write-an-evaluation-brief.md) of a filter, for example "Mark as Unmatched if the notice requires a security clearance that we do not hold." From then on, every new tender the filter finds is compared with them, and you read the reason together with the verdict. The free [Basic plan](../plans-and-billing/plans-and-limits.md) is enough for this.
 
 It does not read the attached documents, where most requirements are written. **Matched** therefore never means that you meet all requirements. Check them in [the original](../sources/original-notice.md).
 

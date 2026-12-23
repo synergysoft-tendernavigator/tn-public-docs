@@ -44,7 +44,7 @@ Partners in one joint bid may calculate it together. Companies that compete with
 
 ## How do I treat such tenders in a filter?
 
-Tell the AI what a partner can cover. Otherwise it rejects tenders you could win together. Training example for the evaluation brief:
+With a partner, contracts come into reach that were too large or too broad before. A [filter](../filters/how-filters-work.md) can look for them every day, if you tell the AI what the partner covers. Otherwise it rejects tenders you could win together. Training example for the evaluation brief:
 
 > We have a partner for electrical work. If a tender fits our services and also requires electrical work, mark it as Matched and say that a partner is needed.
 

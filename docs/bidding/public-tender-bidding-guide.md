@@ -18,6 +18,8 @@ A public tender is an open invitation from a public buyer, such as a ministry, a
 | 4. Write and submit | Where are the points, and how do we get the bid in on time? | [How buyers score bids](how-buyers-score-bids.md), [Deadlines and portal outages](deadlines-and-portal-outages.md) |
 | 5. After the decision | Why did we win or lose, and what can we still do? | [Feedback, standstill and challenges](feedback-standstill-and-challenges.md) |
 
+Phase 1 starts again with every new notice, so it is the part worth automating. A [filter in Tender Navigator](../filters/how-filters-work.md) looks through new notices from more than 200 sources every day and tells you in writing why the ones it picks up fit your company or not. To see what is open in your field right now, use the [free search](https://tendernavigator.com/search). It needs no account.
+
 You do not know a word? Look in the [procurement glossary](procurement-glossary.md).
 
 ## Second check before you commit the team

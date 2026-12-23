@@ -1,6 +1,6 @@
 # All Tender Navigator guides by task
 
-Choose what you want to do. Each guide answers one question and can be read on its own. The [start page](../README.md) has a shorter selection for the most common tasks.
+Choose what you want to do. Each guide answers one question and can be read on its own. The [start page](../README.md) has a shorter selection for the most common tasks. New here? [Search tenders without an account](https://tendernavigator.com/search) and see what is open in your field.
 
 ## Get started
 

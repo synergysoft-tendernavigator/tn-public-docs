@@ -79,7 +79,7 @@ For each of the first ten results, somebody compares the reasoning with the brie
 3. Answer the [seven questions](../results/decide-whether-to-bid.md#step-2-answer-seven-questions-from-the-original).
 4. If the first four are a yes, press **Save to list** and set the stage to **Reviewing**.
 
-**The result:** the company has an active filter, knows why the first tenders were matched or not, and discusses only those it has checked in the original.
+**The result:** the company has an active filter, knows why the first tenders were matched or not, and discusses only those it has checked in the original. Everything in this example works on the free [Basic plan](../plans-and-billing/plans-and-limits.md). [Try step 1 with your own words](https://tendernavigator.com/search).
 
 ## Which mistakes are likely here?
 

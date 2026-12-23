@@ -7,6 +7,7 @@ Each answer is complete in one or two sentences. The link leads to the page with
 | Question | Short answer | Details |
 | --- | --- | --- |
 | What is Tender Navigator? | A service that collects public tenders from many portals, lets you search them in one place and evaluates new ones every day against your own criteria | [What is Tender Navigator?](../getting-started/what-is-tender-navigator.md) |
+| Is it right for my company? | Probably, if you watch several portals or countries, or if you sort through many notices that do not fit | [Who benefits, and who does not](../getting-started/what-is-tender-navigator.md#is-it-right-for-my-company) |
 | Can I try it without an account? | Yes. The public search is open to everyone and shows a short preview of the results | [Search without signing up](../search/search-public-tenders.md#can-i-search-for-public-tenders-without-signing-up) |
 | How fast do I see a first result? | Search results at once. The first AI verdicts usually within a day after you activate a filter | [Quick start](../getting-started/quick-start.md) |
 | Is there a demonstration? | Yes. The platform tour works with labelled example data and does not change your account | [Platform tour](../getting-started/platform-tour.md) |

@@ -40,6 +40,8 @@ Bid B wins although it costs 15 percent more. If B lowered its price to 220,000,
 4. Answer every sub-criterion, in the order and with the words of the buyer.
 5. Give evidence for each claim. The buyer can only score what is written in the bid.
 
+You can also choose tenders by their criteria. Write into the [evaluation brief](../evaluation/write-an-evaluation-brief.md) of a filter, for example: "We prefer contracts in which quality counts more than price." If the notice states the weighting, the AI can take it into account.
+
 ## Can a very low price be a problem?
 
 Yes.
