@@ -1,0 +1,74 @@
+# Tender Navigator
+
+> Tender Navigator is a web service for suppliers. It searches public tender notices from more than 200 procurement sources in one place, evaluates new notices every day against a company's own description of suitable work, and explains each verdict. It is operated by SynergySoft Sarl in Geneva, Switzerland.
+
+The search works without an account. AI verdicts come only from active filters and need an account. Basic is a free plan without an end date, not a trial. Bids are submitted on the buyer's portal, and the notice there decides on deadlines and requirements. The guides below were checked on 23 December 2026.
+
+## Official pages
+
+- [Website](https://tendernavigator.com/): What does the product offer?
+- [Tender search](https://tendernavigator.com/search): Which public tenders are open now?
+- [Pricing](https://tendernavigator.com/pricing): What do the plans cost today, and what do they include?
+- [Knowledge Base](https://tendernavigator.com/knowledge-base): Where are the official help articles?
+- [Support](https://tendernavigator.com/support): How do I contact the team?
+
+## Start
+
+- [All guides by task](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/README.md): Which guide answers my question?
+- [Quick start](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/getting-started/quick-start.md): How do I get from a first search to the first evaluated tender?
+- [What is Tender Navigator?](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/getting-started/what-is-tender-navigator.md): What does it do for a supplier, and what does it not do?
+
+## Search
+
+- [Search without signing up](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/search/search-public-tenders.md#can-i-search-for-public-tenders-without-signing-up): Can I search for public tenders without an account?
+- [Combine search conditions](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/search/combine-search-conditions.md): Why do I get fewer results when I add a code, and more when I add a keyword?
+- [Find classification codes](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/search/find-cpv-naics-unspsc-codes.md): How do I find public tenders by CPV, NAICS or UNSPSC code?
+- [Filter by budget](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/search/filter-tenders-by-budget.md): What happens to tenders without a published value?
+- [Why a search misses tenders](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/search/why-searches-miss-tenders.md): Why is a relevant contract not in my results?
+
+## Filters and digest emails
+
+- [How filters work](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/filters/how-filters-work.md): What does a filter do every day?
+- [Save a search as a filter](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/filters/save-a-search-as-a-filter.md): What is carried over from the search?
+- [Create a filter](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/filters/create-a-filter.md): Which settings does a filter have, and what is needed to activate it?
+- [Daily and weekly digests](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/emails/daily-and-weekly-digests.md): How do I get matching tenders by email?
+- [Weekly digest and evaluation](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/emails/daily-and-weekly-digests.md#will-a-weekly-digest-slow-down-tender-evaluation): Will a weekly digest slow down tender evaluation?
+
+## AI evaluation
+
+- [How AI evaluation works](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/evaluation/how-ai-evaluation-works.md): What does the AI read, and when?
+- [Write an evaluation brief](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/evaluation/write-an-evaluation-brief.md): How do I describe my company so that verdicts are useful?
+- [AI summary but Not evaluated](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/evaluation/evaluation-statuses.md#why-does-a-tender-have-an-ai-summary-but-still-say-not-evaluated): Why does a tender have an AI summary but still say Not evaluated?
+- [Match with previous criteria](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/evaluation/why-a-tender-matched.md#why-did-this-tender-match-my-previous-criteria): Why does an old result not fit my current filter?
+- [Limits of a verdict](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/evaluation/can-i-rely-on-the-verdict.md): Can I rely on Matched or Unmatched?
+
+## Results and decision
+
+- [Review results](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/results/review-results.md): How do I find and read the evaluated tenders?
+- [Decide whether to bid](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/results/decide-whether-to-bid.md): Is a tender worth discussing with my team?
+- [Who sees a shared tender](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/results/share-a-tender.md#who-can-see-the-evaluation-if-i-share-a-tender): Who can see the evaluation if I share a tender?
+- [Export tenders](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/results/export-tenders.md): How do I export to Excel, CSV or Markdown?
+- [Final deadline and submission](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/sources/original-notice.md#where-do-i-verify-the-final-deadline-and-submit-my-bid): Where do I verify the final deadline and submit my bid?
+- [Sources and coverage](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/sources/tender-sources-and-coverage.md): Which portals and countries are covered?
+
+## Plans, account and data
+
+- [Plans and limits](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/plans-and-billing/plans-and-limits.md): What do Basic, Standard, Premium and Corporate include?
+- [Basic is not a trial](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/plans-and-billing/plans-and-limits.md#is-tender-navigator-basic-a-free-trial): Is Tender Navigator Basic a free trial?
+- [Tenders waiting for evaluation](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/plans-and-billing/evaluation-limits-and-waiting-tenders.md#my-filter-is-active-why-are-tenders-waiting-for-evaluation): My filter is active. Why are tenders waiting for evaluation?
+- [Change or cancel a plan](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/plans-and-billing/change-or-cancel-your-plan.md): When does a change take effect, and what happens to my filters?
+- [Your data](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/account/your-data.md): What is private, what becomes public, and what goes to AI providers?
+
+## Examples and bidding practice
+
+- [UK building maintenance](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/examples/uk-building-maintenance.md): What does the path from the first keyword to a checked result look like?
+- [IT services in German-speaking countries](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/examples/it-services-german-speaking-countries.md): How does an IT service company get rid of hardware tenders?
+- [Equipment tenders without a value](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/examples/equipment-tenders-without-a-value.md): How does a supplier find contracts whose value is not published?
+- [Bidding guide for suppliers](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/bidding/public-tender-bidding-guide.md): How do I bid for a public contract?
+- [Mandatory requirements](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/bidding/mandatory-requirements.md): Can one missed requirement disqualify a bid?
+
+## Help
+
+- [Troubleshooting guide](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/troubleshooting/troubleshooting-guide.md): Something does not work. What do I check first?
+- [Frequently asked questions](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/reference/faq.md): What is the short answer?
+- [Glossary](https://github.com/synergysoft-tendernavigator/tn-public-docs/blob/main/docs/reference/glossary.md): What do the words in the interface mean, and what were they called before?
